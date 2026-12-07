@@ -15,6 +15,7 @@ const Header = () => {
                 <li className='text-white'>About us</li>
             </ul>
             <button className='text-white bg-gradient-to-r from-orange-500 to-yellow-400 '>Log in</button>
+            <h1>salo</h1>
         </div>
       </nav>
     </div>
